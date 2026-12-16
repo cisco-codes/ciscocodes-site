@@ -1,6 +1,6 @@
 # ciscocodes.com
 
-Personal site for Francisco Baez, Platform Support Engineer in Tempe, AZ.
+Personal site for Francisco Baez, Platform Support Engineer in Phoenix Area, AZ.
 
 **Live:** https://ciscocodes.com
 
